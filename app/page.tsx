@@ -3,7 +3,7 @@ import { headers } from "next/headers";
 import { connection } from "next/server";
 
 // ✏️ Change this to your name:
-const MY_NAME = "Your Name";
+const MY_NAME = "Daniil Hrybinyk";
 
 export default function Home() {
   return (
